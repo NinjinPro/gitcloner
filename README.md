@@ -43,6 +43,7 @@ GITCLONER provides a **simple, portable, and configurable** way to clone all tex
 ---
 
 ## Project Structure
+```
 gitcloner/
 ├── README.md
 ├── cloner.py
@@ -50,6 +51,7 @@ gitcloner/
 ├── ignore.py
 ├── main.py
 └── utils.py
+```
 
 ---
 
@@ -81,8 +83,8 @@ None – GITCLONER runs entirely on the Python standard library.
 
 ### 1. Clone the repository
 
-git clone https://github.com/yourusername/gitcloner.git
-cd gitcloner
+- git clone https://github.com/yourusername/gitcloner.git
+- cd gitcloner
 
 
 ### 2. (Optional) Create a virtual environment
