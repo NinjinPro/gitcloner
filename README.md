@@ -44,12 +44,12 @@ GITCLONER provides a **simple, portable, and configurable** way to clone all tex
 
 ## Project Structure
 gitcloner/
-├── __init__.py 				-->		# Package marker
-├── main.py						-->		# CLI entry point
-├── cloner.py					-->		# Cloner class (core logic)
-├── ignore.py					-->		# IgnoreParser (pattern matching)
-├── exceptions.py				-->		# Custom exceptions
-└── utils.py					-->		# (Optional) helper functions
+├── README.md
+├── cloner.py
+├── exceptions.py
+├── ignore.py
+├── main.py
+└── utils.py
 
 ---
 
@@ -87,9 +87,9 @@ cd gitcloner
 
 ### 2. (Optional) Create a virtual environment
 
-python -m venv venv
-source venv/bin/activate   # Linux/macOS
-venv\Scripts\activate      # Windows
+- python -m venv venv
+- source venv/bin/activate   # Linux/macOS
+- venv\Scripts\activate      # Windows
 
 
 ### 3. Run directly
@@ -132,7 +132,7 @@ docs/**/*.txt
 ### Basic command
 
 
-python -m gitcloner.main ./my_project ./output.txt
+*python -m gitcloner.main ./my_project ./output.txt*
 
 
 - `./my_project` – the input directory (must contain `.gitignore` or `.clonerignore`).
@@ -147,17 +147,6 @@ python -m gitcloner.main ./my_project ./output.txt
 5. It writes each file’s content preceded by a header line: `--- relative/path ---`.
 6. The output file is overwritten with all collected data.
 
-### Example output file snippet
-
-
---- README.md ---
-# GITCLONER
-...
---- src/main.py ---
-import sys
-...
-
-
 ---
 
 ## Testing
@@ -165,12 +154,13 @@ import sys
 Currently, no automated tests are included.  
 However, you can manually test by:
 
-
+```
 mkdir test_input
 echo "Hello" > test_input/file1.txt
 echo "*.txt" > test_input/.gitignore
 touch test_input/output.txt
 python -m gitcloner.main test_input test_input/output.txt   # Should produce empty output (file ignored)
+```
 
 
 Feel free to add `pytest` tests as needed.
@@ -183,7 +173,7 @@ This is a CLI tool – no deployment is required.
 You can make it globally available by:
 
 
-pip install -e .
+```pip install -e .```
 
 
 Then run it as `gitcloner <input> <output>`.
