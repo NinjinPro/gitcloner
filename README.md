@@ -83,21 +83,23 @@ None – GITCLONER runs entirely on the Python standard library.
 
 ### 1. Clone the repository
 
-- git clone https://github.com/yourusername/gitcloner.git
-- cd gitcloner
+- ```git clone https://github.com/yourusername/gitcloner.git```
+- ```cd gitcloner```
 
 
 ### 2. (Optional) Create a virtual environment
 
-- python -m venv venv
-- source venv/bin/activate   # Linux/macOS
-- venv\Scripts\activate      # Windows
+- ```python -m venv venv```
+- ```source venv/bin/activate```   # Linux/macOS
+- ```venv\Scripts\activate```      # Windows
 
 
 ### 3. Run directly
 
 
+```
 python -m gitcloner.main <input_directory> <output_file>
+```
 
 
 No installation required – just ensure you are in the parent directory of `gitcloner/`.
